@@ -1,0 +1,32 @@
+# Speech Understanding PA2 — Python Requirements
+# ================================================
+# Install automatically via:  python setup.py
+# Or manually via:            pip install -r requirements.txt
+#
+# OS-specific PyTorch (setup.py auto-detects — or install manually):
+#   CPU only  : pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+#   CUDA 12.1 : pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu121
+#   CUDA 11.8 : pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu118
+#   Mac M1/M2 : pip install torch torchaudio
+
+# ── Core (required) ─────────────────────────────────────────
+torch>=2.1.0
+torchaudio>=2.1.0
+numpy>=1.24.0
+scipy>=1.11.0
+transformers>=4.40.0
+accelerate>=0.27.0
+jiwer>=3.0.3
+soundfile>=0.12.1
+scikit-learn>=1.4.0
+librosa>=0.10.1
+reportlab>=4.0.0
+yt-dlp>=2024.1.0
+sounddevice>=0.4.6
+
+# ── Optional (fallbacks exist if absent) ────────────────────
+deepfilternet>=0.5.6
+speechbrain>=1.0.0
+crepe>=0.0.14
+epitran>=1.21
+TTS>=0.22.0

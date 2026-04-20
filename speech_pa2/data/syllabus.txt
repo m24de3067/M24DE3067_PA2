@@ -1,0 +1,82 @@
+# data/syllabus.txt
+# Speech Understanding Course Syllabus – used to train the N-gram LM (Task 1.2)
+# Add full syllabus content here for best results.
+
+Introduction to Speech Processing
+Fundamentals of acoustics and sound propagation
+Digital signal processing for speech
+Sampling theorem Nyquist frequency aliasing quantization
+Short-time Fourier transform spectrogram analysis
+Mel filterbank cepstrum mel-frequency cepstral coefficients MFCC
+Linear frequency cepstral coefficients LFCC constant-Q cepstral coefficients CQCC
+Formant analysis vocal tract model source filter model
+Fundamental frequency F0 pitch estimation voiced unvoiced speech
+Prosody intonation stress rhythm duration energy contour
+
+Acoustic Modeling
+Hidden Markov Model HMM Gaussian mixture model GMM
+Viterbi algorithm forward-backward algorithm Baum-Welch training
+Expectation maximization EM algorithm convergence
+Context-dependent acoustic models triphone monophone
+Deep neural network acoustic model DNN-HMM hybrid
+Connectionist temporal classification CTC loss function
+Attention-based encoder-decoder sequence-to-sequence model
+
+Neural Architectures for Speech
+Recurrent neural network RNN long short-term memory LSTM gated recurrent unit GRU
+Transformer self-attention multi-head attention positional encoding
+Conformer convolution augmented transformer speech recognition
+Wav2Vec 2.0 self-supervised pre-training contrastive loss
+HuBERT hidden unit BERT masked prediction discrete units
+Whisper weakly supervised large-scale pre-training multilingual
+
+Speech Synthesis TTS
+Text-to-speech synthesis grapheme-to-phoneme conversion G2P
+WaveNet autoregressive generative model dilated causal convolution
+Tacotron attention-based sequence-to-sequence mel spectrogram prediction
+FastSpeech non-autoregressive duration predictor length regulator
+VITS variational inference text-to-speech normalizing flow
+YourTTS zero-shot voice cloning speaker adaptation
+Meta MMS massively multilingual speech multilingual TTS low-resource
+
+Speaker Recognition
+Speaker verification identification anti-spoofing
+D-vector d-vector TDNN time-delay neural network
+X-vector x-vector statistics pooling PLDA
+ECAPA-TDNN emphasized channel attention propagation aggregation
+Equal error rate EER detection error tradeoff DET curve
+Spoofing attack replay synthesis conversion countermeasure CM
+LFCC linear frequency cepstral coefficients CQCC constant-Q cepstral
+ASVspoof challenge evaluation protocol tandem DCF
+
+Language Identification
+Language identification LID frame-level utterance-level
+Code-switching Hinglish Hindi English bilingual multilingual
+Language boundary detection switching point timestamp
+Multi-head classification language posterior
+Adversarial robustness perturbation FGSM PGD epsilon
+Signal-to-noise ratio SNR minimum perturbation imperceptible
+
+Evaluation Metrics
+Word error rate WER character error rate CER
+BLEU score translation evaluation
+Mel cepstral distortion MCD synthesized speech quality
+F1 score precision recall confusion matrix
+LID switching accuracy timestamp precision millisecond
+EER equal error rate false acceptance false rejection rate
+
+Low-Resource Speech
+Low-resource language LRL endangered language
+Transfer learning domain adaptation cross-lingual
+Zero-shot voice cloning speaker embedding cross-lingual synthesis
+Santhali Ol Chiki script Munda language
+Maithili Gondi tribal language phonology
+IPA International Phonetic Alphabet unified representation
+Dynamic time warping DTW prosody warping alignment
+Phoneme mapping cross-lingual phoneme set
+
+Noise Robustness
+DeepFilterNet deep filtering neural network denoising
+Spectral subtraction Wiener filtering noise estimation
+Signal-to-noise ratio speech enhancement reverb dereverberation
+Room impulse response convolution data augmentation SpecAugment

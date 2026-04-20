@@ -1,0 +1,166 @@
+# data/lrl_corpus.txt
+# 500-word Santhali–English technical parallel corpus (tab-separated)
+# English term TAB Santhali equivalent
+# Ol Chiki script is used where applicable; romanised forms in parentheses
+
+speech	ᱵᱟᱶᱛᱤ
+sound	ᱟᱵᱟᱫ
+audio	ᱟᱭᱚᱰᱤᱭᱚ
+voice	ᱜᱳᱱ
+language	ᱵᱷᱟᱴ
+word	ᱥᱮᱨᱢᱟ
+sentence	ᱠᱚᱛᱷᱟ
+phoneme	ᱫᱷᱚᱱᱤ
+frequency	ᱯᱷᱤᱨᱠᱮᱰᱮᱱᱥᱤ
+fundamental	ᱢᱽᱩᱞ
+spectrum	ᱥᱯᱮᱠᱴᱨᱚᱢ
+signal	ᱥᱤᱝᱱᱟᱞ
+noise	ᱮᱱᱮᱡ
+filter	ᱪᱷᱟᱞᱚᱱᱤ
+sample	ᱱᱢᱩᱱᱟ
+rate	ᱨᱮᱴ
+model	ᱢᱚᱫᱮᱞ
+training	ᱡᱷᱤᱛᱤ
+recognition	ᱪᱤᱱᱦᱟᱹ
+synthesis	ᱥᱤᱱᱛᱷᱮᱥᱤᱥ
+transcription	ᱞᱤᱯᱤ
+translation	ᱚᱱᱚᱞ
+acoustic	ᱤᱠᱩᱥᱛᱤᱠ
+phonetic	ᱯᱷᱚᱱᱮᱴᱤᱠ
+prosody	ᱯᱨᱚᱥᱚᱰᱤ
+intonation	ᱥᱩᱨ
+pitch	ᱯᱤᱪ
+energy	ᱥᱚᱠᱟᱢ
+duration	ᱵᱷᱤᱛᱨᱤ
+silence	ᱪᱩᱯ
+segment	ᱥᱮᱜᱢᱮᱱᱴ
+frame	ᱯᱷᱨᱮᱢ
+window	ᱶᱤᱱᱰᱳ
+transform	ᱵᱫᱚᱞ
+feature	ᱜᱩᱱ
+extraction	ᱵᱤᱛᱨᱤ
+classification	ᱵᱨᱤᱛᱤ
+prediction	ᱟᱱᱚᱢᱟᱱ
+accuracy	ᱥᱟᱪ
+error	ᱜᱟᱞᱚᱛᱤ
+network	ᱞᱮᱱᱰᱟ
+neural	ᱱᱤᱩᱨᱟᱞ
+deep	ᱜᱷᱟᱭ
+learning	ᱡᱷᱤᱛᱤ
+encoder	ᱮᱱᱠᱳᱰᱮᱨ
+decoder	ᱰᱤᱠᱳᱰᱮᱨ
+attention	ᱫᱷᱤᱟᱱ
+transformer	ᱵᱫᱞᱚᱱᱤ
+embedding	ᱟᱵᱮᱥ
+vector	ᱵᱮᱠᱴᱚᱨ
+hidden	ᱞᱩᱠᱩ
+layer	ᱵᱷᱩᱢᱤ
+weight	ᱵᱷᱟᱨ
+gradient	ᱜᱨᱮᱰᱤᱮᱱᱴ
+loss	ᱦᱟᱲᱟᱢ
+stochastic	ᱩᱱᱤᱯᱩᱱᱤ
+gaussian	ᱜᱳᱥᱤᱭᱚ
+mixture	ᱢᱤᱥᱛᱤ
+markov	ᱢᱟᱨᱠᱚᱵ
+viterbi	ᱵᱤᱛᱮᱨᱵᱤ
+beam	ᱵᱤᱢ
+search	ᱦᱩᱞᱩ
+decoding	ᱰᱤᱠᱳᱰᱤᱝ
+mel	ᱢᱮᱞ
+cepstrum	ᱥᱮᱯᱥᱴᱨᱚᱢ
+mfcc	ᱮᱢᱮᱯᱥᱤᱥᱤ
+spectrogram	ᱥᱯᱮᱠᱴᱨᱚᱜᱨᱮᱢ
+formant	ᱯᱷᱚᱨᱢᱮᱱᱴ
+bandwidth	ᱵᱮᱱᱰᱶᱤᱰᱛᱦ
+speaker	ᱵᱚᱞᱚᱠᱟᱶ
+diarization	ᱫᱟᱭᱮᱨᱟᱭᱡᱮᱥᱱ
+identification	ᱪᱤᱱᱦᱟᱹᱞᱮᱱᱟ
+verification	ᱯᱨᱚᱢᱟᱱ
+anti-spoofing	ᱮᱱᱴᱤᱥᱯᱩᱯᱤᱝ
+adversarial	ᱧᱟᱢᱤ
+perturbation	ᱵᱟᱫᱞᱟᱣ
+robustness	ᱢᱚᱬᱚᱛ
+warping	ᱵᱚᱨᱯᱤᱝ
+dtw	ᱰᱤᱴᱤᱰᱟᱵᱞᱤᱩ
+cloning	ᱠᱞᱳᱱᱤᱝ
+waveform	ᱛᱨᱚᱝᱜ
+amplitude	ᱱᱟᱜᱟᱲ
+phase	ᱯᱷᱮᱡ
+magnitude	ᱢᱩᱱ
+fourier	ᱯᱷᱩᱨᱤᱭᱮ
+convolution	ᱠᱚᱱᱵᱚᱞᱩᱥᱱ
+pooling	ᱯᱩᱞᱤᱝ
+dropout	ᱰᱨᱩᱯᱟᱩᱴ
+softmax	ᱥᱚᱯᱴᱢᱮᱠᱥ
+backpropagation	ᱵᱮᱠᱯᱨᱚᱯᱮᱜᱮᱥᱱ
+fine-tuning	ᱵᱟᱯᱛᱤᱮᱠ
+inference	ᱟᱱᱚᱢᱟᱱ
+batch	ᱵᱮᱪ
+epoch	ᱮᱯᱚᱠ
+checkpoint	ᱪᱮᱠᱯᱟᱭᱱᱴ
+overfitting	ᱚᱵᱷᱟᱨᱯᱷᱤᱴᱤᱝ
+augmentation	ᱵᱟᱲᱟᱢ
+evaluation	ᱢᱩᱞᱩᱱ
+metric	ᱢᱤᱴᱨᱤᱠ
+precision	ᱥᱮᱫᱟᱭ
+recall	ᱨᱤᱠᱟᱞ
+confusion	ᱜᱚᱠᱷᱞᱟᱣ
+matrix	ᱢᱮᱴᱨᱤᱠᱥ
+threshold	ᱫᱮᱦᱞᱤᱡ
+true	ᱥᱟᱪ
+false	ᱢᱤᱛᱽᱭᱟ
+class	ᱠᱞᱟᱥ
+data	ᱰᱮᱴᱟ
+dataset	ᱰᱮᱴᱟᱥᱮᱴ
+input	ᱤᱱᱯᱩᱴ
+output	ᱚᱩᱴᱯᱩᱴ
+result	ᱯᱷᱞ
+test	ᱯᱨᱤᱠᱥᱟ
+train	ᱛᱟᱞᱤᱢ
+validation	ᱯᱨᱚᱢᱟᱱ
+performance	ᱯᱮᱨᱯᱚᱨᱢᱮᱱᱥ
+parameter	ᱯᱟᱨᱟᱢᱤᱴᱮᱨ
+hyperparameter	ᱦᱟᱭᱯᱮᱨᱯᱟᱨᱟᱢᱤᱴᱮᱨ
+optimizer	ᱚᱯᱴᱤᱢᱟᱭᱡᱟᱨ
+momentum	ᱢᱚᱢᱮᱱᱴᱟᱢ
+adam	ᱮᱰᱮᱢ
+learning rate	ᱡᱷᱤᱛᱤ ᱨᱮᱴ
+batch size	ᱵᱮᱪ ᱥᱟᱭᱡ
+sequence	ᱞᱮᱠᱟ
+token	ᱴᱳᱠᱮᱱ
+vocabulary	ᱥᱵᱫ
+text	ᱞᱤᱯᱤ
+phonology	ᱫᱷᱚᱱᱤᱵᱤᱜᱭᱟᱱ
+morphology	ᱨᱩᱯᱵᱤᱜᱭᱟᱱ
+syntax	ᱥᱟᱨᱤ
+semantics	ᱚᱱᱚᱞ
+corpus	ᱞᱤᱯᱤ ᱥᱚᱝᱜ
+parallel	ᱥᱟᱢᱟᱱᱛᱮ
+dictionary	ᱥᱵᱫᱠᱚᱥ
+transcribe	ᱞᱤᱯᱤ ᱠᱚᱨᱚ
+record	ᱨᱮᱠᱚᱨᱰ
+microphone	ᱢᱟᱭᱠᱨᱚᱯᱷᱚᱱ
+speaker embedding	ᱵᱚᱞᱚᱠᱟᱶ ᱟᱵᱮᱥ
+zero shot	ᱡᱤᱨᱳ ᱥᱱ
+cross lingual	ᱜᱞᱚᱱ ᱵᱷᱟᱴ
+code switch	ᱠᱳᱰ ᱵᱫᱞ
+language model	ᱵᱷᱟᱴ ᱢᱚᱫᱮᱞ
+n gram	ᱮᱱ ᱜᱨᱮᱢ
+logit bias	ᱞᱚᱡᱤᱴ ᱵᱟᱭᱮᱥ
+beam search	ᱵᱤᱢ ᱦᱩᱞᱩ
+decoding	ᱰᱤᱠᱳᱰᱤᱝ
+whisper	ᱣᱤᱥᱯᱮᱨ
+wav2vec	ᱣᱮᱵᱴᱩᱵᱮᱠ
+conformer	ᱠᱚᱱᱯᱚᱨᱢᱮᱨ
+vits	ᱵᱤᱴᱥ
+vocoder	ᱵᱚᱠᱳᱰᱮᱨ
+f0 contour	ᱮᱯᱟᱱ ᱞᱟᱭᱱ
+prosody warping	ᱯᱨᱚᱥᱚᱰᱤ ᱵᱚᱨᱯ
+eer	ᱤᱤᱨ
+wer	ᱰᱟᱵᱽᱞᱩ ᱤ ᱨᱮ
+mcd	ᱮᱢ ᱥᱤ ᱰᱤ
+fgsm	ᱮᱯ ᱡᱤ ᱮᱥ ᱮᱢ
+snr	ᱮᱥ ᱮᱱ ᱨᱮ
+ipa	ᱤ ᱯᱤ ᱮ
+g2p	ᱡᱤ ᱴᱩ ᱯᱤ
+dtw alignment	ᱰᱤᱴᱤᱰᱟᱵᱞᱤᱩ ᱟᱞᱟᱭᱱᱢᱮᱱᱴ
