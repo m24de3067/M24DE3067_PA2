@@ -1,0 +1,9 @@
+{
+  "wer_en": 0.0,
+  "wer_hi": 0.0,
+  "lid_f1": 0.0,
+  "lid_switch_precision_ms": 0.0,
+  "eer": 0.0,
+  "min_adv_epsilon": 1.0000931313261387e-06,
+  "adv_snr_db": 139.49111370811443
+}
